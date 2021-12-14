@@ -2,7 +2,7 @@
 
 <br>
 
-Purpose: The Tanguay Lab conducts developmental toxicity utilizing the rapidly developing zebrafish. To take advantage of the dynamic model, embryos are exposed to a gradient of concentrations per a chemical from 6 hours post fertilization (hpf) until 120 hpf (5 days). Zebrafish embryos at this life stage contain an acellular matrix (a chorion) that is removed enzymatically prior to exposure. At 120 hpf, the exposed larvae are evaluated for mortality, 16 morphological endpoints, and a tactile response. Although all data collected from this screen are collected as dichotomous data (present/absent), this phenotype atlas serves as a guide to demonstrate the varying degrees of severity in an endpoint.
+Purpose: The Tanguay Lab conducts developmental toxicity utilizing the rapidly developing zebrafish. To take advantage of the dynamic model, embryos are exposed to a gradient of concentrations per a chemical from 6 hours post fertilization (hpf) until 120 hpf (5 days). Zebrafish embryos at this life stage contain an acellular matrix (a chorion) that is removed enzymatically prior to exposure. At 120 hpf, the exposed larvae are evaluated for mortality, 16 morphological endpoints, and a tactile response. Although all data from this screen are collected as dichotomous data (present/absent), this phenotype atlas serves as a guide to demonstrate the varying degrees of severity in an endpoint.
 
 <br>
 

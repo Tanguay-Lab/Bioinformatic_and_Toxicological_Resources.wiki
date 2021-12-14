@@ -14,6 +14,10 @@ This repository consists of helpful links, scripts, and resources for performing
  * Includes ImageJ macros and R scripts that can be used to analyze morphometric images
 <br>
 
+## [Zebrafish Phenotype Atlas](https://github.com/Tanguay-Lab/Bioinformatic_and_Toxicological_Resources/wiki/Zebrafish_Phenotype_Atlas)
+ * 
+<br>
+
 ## RNA Sequencing Analysis
  * **_Under Construction_** 
  * Includes instructions, alternative scripts, software options, and R code used to analyze RNA-seq data

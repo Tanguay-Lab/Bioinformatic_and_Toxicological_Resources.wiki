@@ -15,7 +15,7 @@ This repository consists of helpful links, scripts, and resources for performing
 <br>
 
 ## [Zebrafish Phenotype Atlas](https://github.com/Tanguay-Lab/Bioinformatic_and_Toxicological_Resources/wiki/Zebrafish_Phenotype_Atlas)
- * 
+ * Includes descriptions and representative images of morphological endpoints used to assess chemical developmental toxicity
 <br>
 
 ## RNA Sequencing Analysis
